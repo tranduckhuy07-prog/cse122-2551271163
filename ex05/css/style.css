@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: Arial, sans-serif;
+  color: #111111;
+  background-color: #ffffff;
+}
+
+.trang-gioi-thieu {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.tieu-de-cong-ty {
+  margin: 0 0 22px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #C2185B;
+  text-align: center;
+}
+
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-trai .anh-hoa {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.nhan-muc {
+  display: inline-block;
+  margin: 12px 0 8px;
+  padding: 4px 10px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+  background-color: #FFC0CB;
+}
+
+.cot-phai .nhan-muc:first-child {
+  margin-top: 0;
+}
+
+.ds-vuong {
+  margin: 0 0 12px;
+  padding-left: 24px;
+  line-height: 1.9;
+  list-style-type: square;
+}
+
+.ds-tron {
+  margin: 0 0 18px;
+  padding-left: 24px;
+  line-height: 1.9;
+  list-style-type: circle;
+}
+
+.ban-quyen {
+  margin: 20px 0 0;
+  color: #0000EE;
+  text-decoration: underline;
+  text-align: center;
+  font-size: 14px;
+}
