@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f1f5f9">
+  <title>Đồng hồ điện tử thời gian thực</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="khung-bai">
+    <header class="tieu-de">
+      <p class="nhan">ĐỒNG HỒ THỜI GIAN THỰC</p>
+      <h1>Thời gian hiện tại</h1>
+      <p class="mo-ta">Giờ địa phương trên thiết bị của bạn</p>
+    </header>
+
+    <section class="the-dong-ho" aria-label="Đồng hồ điện tử">
+      <div class="dong-ho" id="dong-ho" role="timer" aria-live="off" aria-label="Thời gian hiện tại">
+        <img id="gio-hang-chuc" src="images/00.gif" alt="" aria-hidden="true">
+        <img id="gio-hang-don-vi" src="images/00.gif" alt="" aria-hidden="true">
+        <img class="hai-cham" src="images/haicham.gif" alt="" aria-hidden="true">
+        <img id="phut-hang-chuc" src="images/00.gif" alt="" aria-hidden="true">
+        <img id="phut-hang-don-vi" src="images/00.gif" alt="" aria-hidden="true">
+        <img class="hai-cham" src="images/haicham.gif" alt="" aria-hidden="true">
+        <img id="giay-hang-chuc" src="images/00.gif" alt="" aria-hidden="true">
+        <img id="giay-hang-don-vi" src="images/00.gif" alt="" aria-hidden="true">
+        <time class="sr-only" id="thoi-gian-van-ban"></time>
+      </div>
+    </section>
+
+    <p class="chao" id="loi-chao" aria-live="polite" aria-atomic="true"></p>
+  </main>
+</body>
+</html>
