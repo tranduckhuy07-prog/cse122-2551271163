@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 32px 16px;
+  background: #eaf1f8 url("../images/Nen.gif") repeat;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 22px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.to-lich {
+  border: 1px solid #ccc;
+  background: #fff;
+  overflow: hidden;
+}
+
+.to-lich div {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #eee;
+}
+
+.to-lich div:last-child {
+  border-bottom: 0;
+}
+
+.nam,
+.thu {
+  color: #1565c0;
+  font-size: 18px;
+}
+
+.nam {
+  color: #c62828;
+  font-size: 14px;
+}
+
+.ngay {
+  color: #c62828;
+  font-size: 52px;
+  font-weight: 700;
+  min-height: 72px;
+}
+
+.chao {
+  margin: 16px 0;
+  color: #c62828;
+  font-size: 17px;
+  font-style: italic;
+}
+
+#form-lich {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 8px;
+  border: 2px solid #1565c0;
+  border-radius: 8px;
+}
+
+#form-lich label {
+  display: none;
+}
+
+#form-lich input {
+  width: 62px;
+  height: 36px;
+  padding: 4px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  text-align: center;
+}
+
+#form-lich input[name="nam"] {
+  width: 82px;
+}
+
+#form-lich button {
+  height: 36px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #1565c0;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  #form-lich {
+    flex-wrap: wrap;
+  }
+}
