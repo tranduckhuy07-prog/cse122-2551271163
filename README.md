@@ -2,7 +2,7 @@
 
 ## Description
 
-Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex14`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu liên hệ, thư viện ảnh, trang chuyên đề thiên nhiên và các trang tương tác thời gian thực.
+Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex15`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
 
 ### Danh sách bài tập
 
@@ -22,6 +22,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 | `ex12` | Lịch tờ theo ngày tháng năm | HTML5, CSS3, JavaScript |
 | `ex13` | Đồng hồ điện tử thời gian thực | HTML5, CSS3, JavaScript |
 | `ex14` | 6 kỳ quan thiên nhiên Việt Nam | HTML5, CSS Grid, JavaScript |
+| `ex15` | Máy tính bỏ túi đơn giản | HTML5, CSS Grid, JavaScript |
 ---
 
 ## Installation
@@ -48,6 +49,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 - **Bài 12 (`ex12`):** Mở `ex12/index.html` để xem và tương tác với lịch tờ theo ngày, tháng, năm.
 - **Bài 13 (`ex13`):** Mở `ex13/index.html` để xem đồng hồ điện tử hiển thị giờ, phút, giây và lời chào cập nhật theo thời gian thực trên thiết bị.
 - **Bài 14 (`ex14`):** Mở `ex14/index.html` để xem lưới sáu kỳ quan thiên nhiên Việt Nam. Các thẻ được kết xuất từ dữ liệu trong `ex14/js/script.js`.
+- **Bài 15 (`ex15`):** Mở `ex15/index.html` để dùng máy tính với phép cộng, trừ, nhân, chia, phần dư và dấu ngoặc. Có thể thao tác bằng các nút trên trang hoặc bàn phím.
 
 ---
 
@@ -122,6 +124,29 @@ danhSachKyQuan.appendChild(noiDungThe);
 
 > Mỗi đối tượng trong mảng dữ liệu tạo thành một thẻ bài viết có tiêu đề đánh số và phần mô tả.
 
+### 4. Tính biểu thức bằng bộ phân tích cú pháp an toàn (`ex15/js/script.js`)
+
+```javascript
+function docTong() {
+  let giaTri = docNhanChia();
+
+  while (true) {
+    boQuaKhoangTrang();
+    const toanTu = nguon[viTri];
+
+    if (toanTu !== "+" && toanTu !== "-") {
+      return giaTri;
+    }
+
+    viTri += 1;
+    const soHangPhai = docNhanChia();
+    giaTri = toanTu === "+" ? giaTri + soHangPhai : giaTri - soHangPhai;
+  }
+}
+```
+
+> Bộ phân tích cú pháp gọi `docNhanChia()` trước khi cộng hoặc trừ để giữ đúng thứ tự ưu tiên, không thực thi chuỗi nhập như mã JavaScript. Dấu ngoặc, số âm và phép chia/phần dư cho 0 cũng được xử lý an toàn.
+
 ---
 
 ## Screenshots
@@ -144,6 +169,7 @@ Mỗi commit nên chứa một thay đổi nhỏ, có thể kiểm tra độc l�
 feat(ex13): add real-time digital clock
 fix(ex12): validate calendar date input
 feat(ex14): add six-wonders gallery
+feat(ex15): add safe pocket calculator
 docs: improve project README
 ```
 
@@ -153,7 +179,7 @@ Trước khi push, kiểm tra nội dung commit bằng `git diff --cached` để
 
 ## Author / Contact
 
-- **Tác giả:** `Trần Đức Huy`
+- **Tác giả:** `tranduckhuy07-prog`
 - **Mã sinh viên:** `2551271163`
 - **GitHub:** [https://github.com/tranduckhuy07-prog](https://github.com/tranduckhuy07-prog)
 - **Email:** `tranduckhuy07-prog@users.noreply.github.com`
