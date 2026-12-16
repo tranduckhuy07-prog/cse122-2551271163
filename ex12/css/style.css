@@ -4,12 +4,21 @@
   padding: 0;
 }
 
+:root {
+  --mau-do: #c62828;
+  --mau-xanh: #1565c0;
+  --nen-trang: #ffffff;
+  --nen-khung: rgba(255, 255, 255, 0.94);
+  --mau-chu: #222222;
+  --vien-nhat: #cccccc;
+}
+
 body {
   min-height: 100vh;
   padding: 32px 16px;
   background: #eaf1f8 url("../images/Nen.gif") repeat;
   font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-  color: #222;
+  color: var(--mau-chu);
 }
 
 .khung-bai {
@@ -18,14 +27,14 @@ body {
   margin: 0 auto;
   padding: 22px;
   text-align: center;
-  background: rgba(255, 255, 255, 0.94);
+  background: var(--nen-khung);
   border-radius: 10px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 
 .to-lich {
-  border: 1px solid #ccc;
-  background: #fff;
+  border: 1px solid var(--vien-nhat);
+  background: var(--nen-trang);
   overflow: hidden;
 }
 
@@ -41,19 +50,19 @@ body {
   border-bottom: 0;
 }
 
-.nam,
+.thang,
 .thu {
-  color: #1565c0;
+  color: var(--mau-xanh);
   font-size: 18px;
 }
 
 .nam {
-  color: #c62828;
+  color: var(--mau-do);
   font-size: 14px;
 }
 
 .ngay {
-  color: #c62828;
+  color: var(--mau-do);
   font-size: 52px;
   font-weight: 700;
   min-height: 72px;
@@ -61,7 +70,7 @@ body {
 
 .chao {
   margin: 16px 0;
-  color: #c62828;
+  color: var(--mau-do);
   font-size: 17px;
   font-style: italic;
 }
@@ -72,12 +81,21 @@ body {
   justify-content: center;
   gap: 10px;
   padding: 12px 8px;
-  border: 2px solid #1565c0;
+  border: 2px solid var(--mau-xanh);
   border-radius: 8px;
 }
 
-#form-lich label {
-  display: none;
+.truong {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.truong label {
+  color: var(--mau-xanh);
+  font-size: 12px;
+  font-weight: 600;
 }
 
 #form-lich input {
@@ -95,16 +113,37 @@ body {
 
 #form-lich button {
   height: 36px;
+  margin-top: 16px;
   padding: 0 12px;
   border: 0;
   border-radius: 4px;
-  background: #1565c0;
+  background: var(--mau-xanh);
   color: #fff;
   cursor: pointer;
+}
+
+.thong-bao {
+  min-height: 20px;
+  margin-top: 8px;
+  color: var(--mau-do);
+  font-size: 13px;
 }
 
 @media (max-width: 480px) {
   #form-lich {
     flex-wrap: wrap;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #1e293b;
+    --nen-khung: rgba(30, 41, 59, 0.96);
+    --mau-chu: #e2e8f0;
+    --vien-nhat: #64748b;
+  }
+
+  body {
+    background-color: #0f172a;
   }
 }

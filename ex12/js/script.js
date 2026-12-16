@@ -19,17 +19,22 @@ function capNhatLoiChao() {
 }
 
 function hienThiLich(ngay, thang, nam) {
-  const ngayDuocChon = new Date(2000, thang - 1, ngay);
-  ngayDuocChon.setFullYear(nam);
+  const ngayDuocChon = new Date(0);
+  ngayDuocChon.setHours(0, 0, 0, 0);
+  ngayDuocChon.setFullYear(nam, thang - 1, ngay);
   const ngayHopLe =
     ngayDuocChon.getFullYear() === nam &&
     ngayDuocChon.getMonth() === thang - 1 &&
     ngayDuocChon.getDate() === ngay;
 
   if (!ngayHopLe) {
-    alert("Ngày, tháng, năm không hợp lệ.");
+    document.getElementById("thong-bao").textContent =
+      "Ngày, tháng, năm không hợp lệ.";
     return;
   }
+
+  document.getElementById("thong-bao").textContent =
+    "Đã cập nhật lịch thành công.";
 
   document.getElementById("nam").textContent = nam;
   document.getElementById("thang").textContent = "Tháng " + thang;
@@ -50,6 +55,9 @@ inputNam.value = homNay.getFullYear();
 
 capNhatLoiChao();
 hienThiLich(homNay.getDate(), homNay.getMonth() + 1, homNay.getFullYear());
+document.getElementById("thong-bao").textContent = "";
+
+setInterval(capNhatLoiChao, 60000);
 
 form.addEventListener("submit", function (event) {
   event.preventDefault();

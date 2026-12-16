@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lịch tờ theo ngày tháng năm</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main class="khung-bai">
@@ -15,22 +16,27 @@
       <div class="thu" id="thu"></div>
     </div>
 
-    <p class="chao" id="loi-chao"></p>
+    <p class="chao" id="loi-chao" aria-live="polite"></p>
 
     <form id="form-lich">
-      <label for="nhap-ngay">Ngày</label>
-      <input type="number" id="nhap-ngay" name="ngay" min="1" max="31" required>
+      <div class="truong">
+        <label for="nhap-ngay">Ngày</label>
+        <input type="number" id="nhap-ngay" name="ngay" min="1" max="31" required>
+      </div>
 
-      <label for="nhap-thang">Tháng</label>
-      <input type="number" id="nhap-thang" name="thang" min="1" max="12" required>
+      <div class="truong">
+        <label for="nhap-thang">Tháng</label>
+        <input type="number" id="nhap-thang" name="thang" min="1" max="12" required>
+      </div>
 
-      <label for="nhap-nam">Năm</label>
-      <input type="number" id="nhap-nam" name="nam" min="1" max="9999" required>
+      <div class="truong">
+        <label for="nhap-nam">Năm</label>
+        <input type="number" id="nhap-nam" name="nam" min="1" max="9999" required>
+      </div>
 
       <button type="submit">In lịch</button>
     </form>
+    <p class="thong-bao" id="thong-bao" role="status" aria-live="polite"></p>
   </main>
-
-  <script src="js/script.js"></script>
 </body>
 </html>
