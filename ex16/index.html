@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6d28d9">
+  <title>Danh sach viec can lam</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-trang">
+    <article class="ung-dung">
+      <header class="tieu-de">
+        <h1>Danh sách việc cần làm</h1>
+        <p>Quản lý công việc của bạn mỗi ngày</p>
+      </header>
+
+      <form class="thanh-nhap" id="form-them-viec">
+        <input
+          type="text"
+          id="o-nhap-viec"
+          name="ten-viec"
+          placeholder="Nhập công việc mới..."
+          autocomplete="off"
+          aria-label="Tên công việc mới"
+        >
+        <button type="submit" class="nut-them">Thêm</button>
+      </form>
+
+      <ul class="danh-sach-viec" id="danh-sach-viec" aria-label="Danh sách công việc"></ul>
+
+      <footer class="chan-trang">
+        <p id="thong-ke">Còn 0 việc chưa hoàn thành</p>
+      </footer>
+    </article>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

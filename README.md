@@ -2,7 +2,7 @@
 
 ## Description
 
-Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex15`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
+Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex16`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
 
 ### Danh sách bài tập
 
@@ -23,6 +23,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 | `ex13` | Đồng hồ điện tử thời gian thực | HTML5, CSS3, JavaScript |
 | `ex14` | 6 kỳ quan thiên nhiên Việt Nam | HTML5, CSS Grid, JavaScript |
 | `ex15` | Máy tính bỏ túi đơn giản | HTML5, CSS Grid, JavaScript |
+| `ex16` | Danh sách việc cần làm | HTML5, CSS3, JavaScript DOM |
 ---
 
 ## Installation
@@ -50,6 +51,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 - **Bài 13 (`ex13`):** Mở `ex13/index.html` để xem đồng hồ điện tử hiển thị giờ, phút, giây và lời chào cập nhật theo thời gian thực trên thiết bị.
 - **Bài 14 (`ex14`):** Mở `ex14/index.html` để xem lưới sáu kỳ quan thiên nhiên Việt Nam. Các thẻ được kết xuất từ dữ liệu trong `ex14/js/script.js`.
 - **Bài 15 (`ex15`):** Mở `ex15/index.html` để dùng máy tính với phép cộng, trừ, nhân, chia, phần dư và dấu ngoặc. Có thể thao tác bằng các nút trên trang hoặc bàn phím.
+- **Bài 16 (`ex16`):** Mở `ex16/index.html` để thêm công việc bằng nút Thêm hoặc phím Enter, đánh dấu hoàn thành bằng ô vuông/dòng công việc, xóa công việc và theo dõi số việc chưa hoàn thành.
 
 ---
 
@@ -147,6 +149,23 @@ function docTong() {
 
 > Bộ phân tích cú pháp gọi `docNhanChia()` trước khi cộng hoặc trừ để giữ đúng thứ tự ưu tiên, không thực thi chuỗi nhập như mã JavaScript. Dấu ngoặc, số âm và phép chia/phần dư cho 0 cũng được xử lý an toàn.
 
+### 5. Quản lý danh sách công việc bằng mảng trạng thái (`ex16/js/script.js`)
+
+```javascript
+var cacViec = [];
+
+function capNhatThongKe() {
+  var soViecChuaHoanThanh = cacViec.filter(function (viec) {
+    return !viec.hoanThanh;
+  }).length;
+
+  thongKe.textContent =
+    "Còn " + soViecChuaHoanThanh + " việc chưa hoàn thành";
+}
+```
+
+> Mỗi công việc được lưu trong mảng với tên và trạng thái `hoanThanh`. DOM được kết xuất lại sau khi thêm, xóa hoặc thay đổi trạng thái để giao diện và bộ đếm luôn đồng bộ.
+
 ---
 
 ## Screenshots
@@ -170,6 +189,7 @@ feat(ex13): add real-time digital clock
 fix(ex12): validate calendar date input
 feat(ex14): add six-wonders gallery
 feat(ex15): add safe pocket calculator
+feat(ex16): add to-do list application
 docs: improve project README
 ```
 
