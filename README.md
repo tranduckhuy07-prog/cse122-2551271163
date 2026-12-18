@@ -2,7 +2,7 @@
 
 ## Description
 
-Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex19`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
+Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex20`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
 
 ### Danh sách bài tập
 
@@ -27,6 +27,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 | `ex17` | Kiểm tra dữ liệu biểu mẫu (Form Validation) | HTML5, CSS3, JavaScript |
 | `ex18` | Bông điên điển - Món ngon mùa nước nổi | HTML5, CSS3, CSS Grid |
 | `ex19` | Mũi Né - Huyền bí và quyến rũ | HTML5, CSS3, CSS Grid |
+| `ex20` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | HTML5, CSS3, JavaScript, SVG |
 ---
 
 ## Installation
@@ -58,6 +59,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 - **Bài 17 (`ex17`):** Mở `ex17/index.html` để nhập thông tin đăng ký tài khoản; biểu mẫu kiểm tra hợp lệ theo thời gian thực khi gõ và khi bấm nút **Đăng ký**, phản hồi trực quan bằng viền xanh/đỏ và thông báo cụ thể dưới từng ô.
 - **Bài 18 (`ex18`):** Mở `ex18/index.html` để xem bài viết về bông điên điển và hương vị miền Nam; bố cục CSS Grid hiển thị nội dung cạnh hình ảnh trên màn hình rộng và chuyển thành một cột trên màn hình hẹp.
 - **Bài 19 (`ex19`):** Mở `ex19/index.html` để xem trang giới thiệu Mũi Né với ảnh đồi cát, bố cục ảnh trái - nội dung phải, tiêu đề vàng có bóng đổ và khung viền nét đứt.
+- **Bài 20 (`ex20`):** Mở `ex20/index.html` để thử 13 hiệu ứng ảnh bằng CSS Filter, Transform, SVG filter và JavaScript; nút **Gray** được chọn mặc định.
 
 ---
 
@@ -224,6 +226,7 @@ feat(ex16): add to-do list application
 feat(ex17): add form validation
 feat(ex18): add article page
 feat(ex19): add Mui Ne destination page
+feat(ex20): add CSS and SVG image filter lab
 docs: improve project README
 ```
 
