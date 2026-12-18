@@ -2,7 +2,7 @@
 
 ## Description
 
-Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex23`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
+Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex24`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
 
 ### Danh sách bài tập
 
@@ -31,6 +31,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 | `ex21` | Bố cục cổng thông tin 4 vùng | HTML5, CSS Grid Areas |
 | `ex22` | Chuyển đổi giao diện Sáng / Tối | HTML5, CSS Variables, JavaScript |
 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | HTML5, CSS Grid, Hover, Overlay |
+| `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp | HTML5, CSS Grid, Flexbox |
 ---
 
 ## Installation
@@ -66,6 +67,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 - **Bài 21 (`ex21`):** Mở `ex21/index.html` để xem cổng thông tin chia 4 vùng banner, menu, nội dung và quảng cáo bằng `grid-template-areas`; bố cục tự gộp thành một cột trên thiết bị di động.
 - **Bài 22 (`ex22`):** Mở `ex22/index.html` để chuyển giao diện giữa chế độ sáng và tối bằng công tắc; bảng màu được quản lý bằng CSS Variables và JavaScript.
 - **Bài 23 (`ex23`):** Mở `ex23/index.html` để xem thư viện sáu danh thắng trên lưới ba cột; rê chuột lên ảnh để phóng to và xem tên địa danh trên lớp phủ gradient.
+- **Bài 24 (`ex24`):** Mở `ex24/index.html` để xem bảng giá ba gói Starter, Pro và Team; gói Pro ở giữa được nổi bật bằng viền và bóng chàm.
 
 ---
 
@@ -236,6 +238,7 @@ feat(ex20): add CSS and SVG image filter lab
 feat(ex21): add four-area portal layout
 feat(ex22): add light and dark theme switch
 feat(ex23): add hover zoom image gallery
+feat(ex24): add three-tier pricing table
 docs: improve project README
 ```
 
