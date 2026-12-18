@@ -239,6 +239,7 @@ feat(ex21): add four-area portal layout
 feat(ex22): add light and dark theme switch
 feat(ex23): add hover zoom image gallery
 feat(ex24): add three-tier pricing table
+feat(ex01): add four seasons poem
 docs: improve project README
 ```
 
