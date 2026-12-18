@@ -2,7 +2,7 @@
 
 ## Description
 
-Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex17`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
+Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế Web)** từ `ex01` đến `ex18`, sử dụng **HTML5**, **CSS3** và **JavaScript** thuần để xây dựng các trang web theo từng chủ đề: bố cục Flexbox/CSS Grid, danh sách, bảng biểu, biểu mẫu, thư viện ảnh, trang chuyên đề thiên nhiên và các ứng dụng tương tác.
 
 ### Danh sách bài tập
 
@@ -25,6 +25,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 | `ex15` | Máy tính bỏ túi đơn giản | HTML5, CSS Grid, JavaScript |
 | `ex16` | Danh sách việc cần làm | HTML5, CSS3, JavaScript DOM |
 | `ex17` | Kiểm tra dữ liệu biểu mẫu (Form Validation) | HTML5, CSS3, JavaScript |
+| `ex18` | Bông điên điển - Món ngon mùa nước nổi | HTML5, CSS3, CSS Grid |
 ---
 
 ## Installation
@@ -54,6 +55,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122 (Thiết kế W
 - **Bài 15 (`ex15`):** Mở `ex15/index.html` để dùng máy tính với phép cộng, trừ, nhân, chia, phần dư và dấu ngoặc. Có thể thao tác bằng các nút trên trang hoặc bàn phím.
 - **Bài 16 (`ex16`):** Mở `ex16/index.html` để thêm công việc bằng nút Thêm hoặc phím Enter, đánh dấu hoàn thành bằng ô vuông/dòng công việc, xóa công việc và theo dõi số việc chưa hoàn thành.
 - **Bài 17 (`ex17`):** Mở `ex17/index.html` để nhập thông tin đăng ký tài khoản; biểu mẫu kiểm tra hợp lệ theo thời gian thực khi gõ và khi bấm nút **Đăng ký**, phản hồi trực quan bằng viền xanh/đỏ và thông báo cụ thể dưới từng ô.
+- **Bài 18 (`ex18`):** Mở `ex18/index.html` để xem bài viết về bông điên điển và hương vị miền Nam; bố cục CSS Grid hiển thị nội dung cạnh hình ảnh trên màn hình rộng và chuyển thành một cột trên màn hình hẹp.
 
 ---
 
@@ -218,6 +220,7 @@ feat(ex14): add six-wonders gallery
 feat(ex15): add safe pocket calculator
 feat(ex16): add to-do list application
 feat(ex17): add form validation
+feat(ex18): add article page
 docs: improve project README
 ```
 
