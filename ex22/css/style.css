@@ -21,6 +21,8 @@ body.toi {
 body {
   margin: 0;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background: var(--nen);
   color: var(--chu);
   font-family: Arial, Helvetica, sans-serif;
@@ -29,10 +31,13 @@ body {
 
 .thanh-dau {
   display: flex;
-  min-height: 72px;
+  min-height: 68px;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 32px;
+  padding: 14px 18px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
   border-bottom: 1px solid var(--vien);
   background: var(--nen);
   transition: background-color 0.35s ease, border-color 0.35s ease;
@@ -78,58 +83,49 @@ body.toi .dau-gat {
 }
 
 .noi-dung {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-  width: 920px;
-  max-width: calc(100% - 32px);
-  margin: 32px auto;
+  display: flex;
+  width: 900px;
+  max-width: 100%;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 auto;
+  padding: 14px 18px 20px;
 }
 
-.the-gioi-thieu,
-.the-tinh-nang {
-  min-height: 220px;
-  padding: 24px;
+.the-noi-dung {
+  min-height: 84px;
+  padding: 16px 16px 14px;
   border: 1px solid var(--vien);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--the);
   transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
 }
 
-.the-gioi-thieu h2,
-.the-tinh-nang h2 {
-  margin-top: 0;
+.the-noi-dung h2 {
+  margin: 0 0 10px;
   color: var(--nhan);
+  font-size: 16px;
   transition: color 0.35s ease;
 }
 
-.the-gioi-thieu p {
-  line-height: 1.6;
+.the-noi-dung p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
 }
 
-.khung-mau {
-  display: flex;
-  gap: 12px;
-}
-
-.khung-mau span {
-  display: block;
-  width: 64px;
-  height: 64px;
-  border: 2px solid var(--vien);
-  border-radius: 10px;
-}
-
-.khung-mau span:nth-child(1) {
+.chan-trang {
+  width: 900px;
+  max-width: 100%;
+  min-height: 50px;
+  margin: 0 auto;
+  padding: 14px 18px;
+  border-top: 1px solid var(--vien);
   background: var(--nen);
-}
-
-.khung-mau span:nth-child(2) {
-  background: var(--the);
-}
-
-.khung-mau span:nth-child(3) {
-  background: var(--nhan);
+  color: var(--chu);
+  font-size: 13px;
+  transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
 }
 
 @media (max-width: 700px) {
@@ -142,6 +138,6 @@ body.toi .dau-gat {
   }
 
   .noi-dung {
-    grid-template-columns: 1fr;
+    padding-inline: 16px;
   }
 }

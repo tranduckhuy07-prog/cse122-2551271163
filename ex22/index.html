@@ -6,31 +6,32 @@
   <title>Chuyển đổi giao diện Sáng / Tối</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="toi">
   <header class="thanh-dau">
     <h1>Chế độ Tối / Sáng</h1>
-    <button type="button" class="cong-gat" id="cong-gat" role="switch" aria-checked="false" aria-label="Chuyển sang chế độ tối">
+    <button type="button" class="cong-gat" id="cong-gat" role="switch" aria-checked="true" aria-label="Chuyển sang chế độ sáng">
       <span class="dau-gat"></span>
     </button>
   </header>
 
   <main class="noi-dung">
-    <section class="the-gioi-thieu">
-      <h2>Giao diện thích ứng</h2>
-      <p>Chuyển đổi giữa chế độ sáng và tối bằng công tắc ở góc trên bên phải.</p>
-      <p>Hai chế độ sử dụng bảng màu được định nghĩa bằng CSS Variables.</p>
+    <section class="the-noi-dung">
+      <h2>Biến CSS (CSS Variables)</h2>
+      <p>Toàn bộ màu sắc được khai báo bằng <code>:root</code> và ghi đè bằng <code>class .toi</code>.</p>
     </section>
 
-    <section class="the-tinh-nang">
-      <h2>Tính năng CSS Variables</h2>
-      <div class="khung-mau">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
+    <section class="the-noi-dung">
+      <h2>Chuyển đổi bằng JavaScript</h2>
+      <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>body</code> → mọi thành phần đổi màu.</p>
+    </section>
+
+    <section class="the-noi-dung">
+      <h2>Chuyển màu mượt</h2>
+      <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
     </section>
   </main>
 
+  <footer class="chan-trang">Đây là giao diện ở chế độ Tối (đang bật)</footer>
   <script src="js/script.js"></script>
 </body>
 </html>

@@ -1,5 +1,6 @@
 const congGat = document.getElementById("cong-gat");
 const theBody = document.body;
+const chanTrang = document.querySelector(".chan-trang");
 
 congGat.addEventListener("click", function () {
   theBody.classList.toggle("toi");
@@ -10,4 +11,7 @@ congGat.addEventListener("click", function () {
     "aria-label",
     dangBatCheDoToi ? "Chuyển sang chế độ sáng" : "Chuyển sang chế độ tối"
   );
+  chanTrang.textContent = dangBatCheDoToi
+    ? "Đây là giao diện ở chế độ Tối (đang bật)"
+    : "Đây là giao diện ở chế độ Sáng (đang bật)";
 });
